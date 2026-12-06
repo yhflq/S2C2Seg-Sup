@@ -1,6 +1,6 @@
 # S2C2Seg++ on maritime benchmarks
 
-**[Open the supplementary PDF (9 pages)](./S2C2Seg-Plus-Plus-Maritime-Supplement.pdf)**
+**[Open the supplementary PDF (9 pages)](https://yhflq.github.io/S2C2Seg-Sup/sup.pdf)**
 
 *Training-Free Maritime Scene Segmentation on USV Benchmarks*  
 Yuhao Qing, Yueying Wang, Weidong Zhang, Jie Wen, and Xin Xu
